@@ -1,0 +1,11 @@
+{
+  "rules": [
+    "Always use Python 3 and FastAPI for the backend.",
+    "Use the official google-generativeai SDK for all Gemini API integrations.",
+    "Always write clean, well-commented code with clear docstrings.",
+    "Follow PEP 8 style guidelines for Python code.",
+    "Use environment variables for all API keys and secrets — never hardcode them.",
+    "Use Pydantic models for request/response validation in FastAPI.",
+    "Keep AI prompt logic in ai_router.py, separate from the main app."
+  ]
+}
